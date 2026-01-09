@@ -1,0 +1,8 @@
+openai
+langchain
+langchain-openai
+langchain-community
+langchain-core
+ddgs
+requests
+python-dotenv
